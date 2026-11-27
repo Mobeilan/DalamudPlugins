@@ -2,8 +2,8 @@
   {
     "Author": "Mobeilan",
     "Name": "收艇队列",
-    "Punchline": "勾选角色，依次登录并执行 DR 收艇。",
-    "Description": "勾选当前账号下的角色。已勾选的角色会自动登录，执行一次 /pdr submarine，收完再切换下一个，直到全部跑完。",
+    "Punchline": "纯AI制作 调用dr收艇模块一键收取可选取的同账号下不同角色艇房的小工具",
+    "Description": "纯AI制作 调用dr收艇模块一键收取可选取的同账号下不同角色艇房的小工具",
     "Changelog": "首饰价值按游戏固定收购价计算，并记录每个角色最后一次收艇后的桶装青磷水和魔导机械修理材料数量。",
     "InternalName": "SubmarineQueue",
     "AssemblyVersion": "1.1.0.0",
@@ -13,7 +13,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/plugins/SubmarineQueue/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/plugins/SubmarineQueue/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/plugins/SubmarineQueue/latest.zip",
-    "LastUpdate": 1795752030,
+    "LastUpdate": 1795753115,
     "Tags": [
       "utility"
     ],
