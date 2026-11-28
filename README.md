@@ -20,8 +20,8 @@ https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/pluginmaster.json
 ## 游戏浏览器
 
 - 内部名：GameBrowser
-- 版本：1.0.3.0
+- 版本：1.0.4.0
 - 作者：Mobeilan
 - 命令：`/web`
 
-在游戏窗口里打开网页。`/web` 打开浏览器，`/web 网址` 直接访问。打开后键盘仍留在游戏里，只有输入文字时才会交给插件；其他插件窗口被选中时会显示在网页前面。设置里可以从本机火狐或 Edge 导入登录状态。需要本机已安装 Microsoft Edge WebView2 运行时。
+在游戏窗口里打开网页。`/web` 打开浏览器，`/web 网址` 直接访问。打开后键盘仍留在游戏里，只有输入文字时才会交给插件；其他插件窗口被选中时会显示在网页前面。设置里可以导入火狐或 Edge 导出的密码 CSV，密码只加密留在本机。需要本机已安装 Microsoft Edge WebView2 运行时。
