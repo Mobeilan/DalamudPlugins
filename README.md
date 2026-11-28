@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/pluginmaster.json
 ## 游戏浏览器
 
 - 内部名：GameBrowser
-- 版本：1.0.5.0
+- 版本：1.0.6.0
 - 作者：Mobeilan
 - 命令：`/web`
 
