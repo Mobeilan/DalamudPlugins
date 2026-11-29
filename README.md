@@ -11,11 +11,11 @@ https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/pluginmaster.json
 ## 收艇队列
 
 - 内部名：SubmarineQueue
-- 版本：1.1.10.0
+- 版本：1.1.12.0
 - 作者：Mobeilan
 - 命令：`/sq`
 
-纯AI制作 调用dr收艇模块一键收取可选取的同账号下不同角色艇房的小工具。需要已安装 Daily Routines 的自动收取潜水艇。
+纯AI制作 内置收艇并一键收取可选取的同账号下不同角色艇房的小工具。
 
 ## 游戏浏览器
 
