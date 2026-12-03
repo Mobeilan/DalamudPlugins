@@ -61,14 +61,14 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/CloudMusic/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/CloudMusic/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/CloudMusic/latest.zip",
-    "LastUpdate": 1796293188,
+    "LastUpdate": 1796294954,
     "Tags": [
       "utility"
     ],
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "IconUrl": null,
+    "IconUrl": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/CloudMusic/images/icon.png",
     "AcceptsFeedback": false
   }
 ]
