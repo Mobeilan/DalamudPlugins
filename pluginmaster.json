@@ -13,14 +13,14 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/SubmarineQueue/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/SubmarineQueue/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/SubmarineQueue/latest.zip",
-    "LastUpdate": 1796278195,
+    "LastUpdate": 1796294027,
     "Tags": [
       "utility"
     ],
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "IconUrl": null,
+    "IconUrl": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/SubmarineQueue/images/icon.png",
     "AcceptsFeedback": false
   },
   {
