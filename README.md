@@ -5,7 +5,7 @@ Mobeilan 的第三方 Dalamud 插件仓库。
 在 Dalamud 的设置里打开「自定义插件仓库」，添加下面这个地址，就可以在线安装和更新：
 
 ```
-https://raw.githubusercontent.com/Mobeilan/dalamudplugins/main/pluginmaster.json
+https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ```
 
 ## 收艇队列
