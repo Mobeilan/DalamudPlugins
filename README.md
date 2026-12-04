@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 收艇队列
 
 - 内部名：SubmarineQueue
-- 版本：1.2.8.0
+- 版本：1.2.9.0
 - 作者：Mobeilan
 - 命令：`/sq`
 
