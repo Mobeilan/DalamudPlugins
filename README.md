@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 网易云音乐
 
 - 内部名：CloudMusic
-- 版本：2.0.0.0
+- 版本：2.0.1.0
 - 作者：Mobeilan
 - 命令：`/wyy`
 
