@@ -25,3 +25,12 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 - 命令：`/web`
 
 在游戏窗口里打开网页。`/web` 打开浏览器，`/web 网址` 直接访问，支持多标签页同时打开多个网页。打开后键盘仍留在游戏里，只有输入文字时才会交给插件；其他插件窗口被选中时会显示在网页前面。设置里可以导入火狐或 Edge 导出的密码 CSV，密码只加密留在本机。需要本机已安装 Microsoft Edge WebView2 运行时。
+
+## 网易云音乐
+
+- 内部名：CloudMusic
+- 版本：2.0.0.0
+- 作者：Mobeilan
+- 命令：`/wyy`
+
+在游戏里搜索和播放网易云音乐。`/wyy` 打开主界面，`/wyy mini` 打开迷你条。可以扫码登录后查看我喜欢的音乐和歌单，并显示封面和歌词。播放时会关掉游戏里的背景音乐，暂停后恢复。会员歌曲在当前账号不能完整播放时不会改放试听。
