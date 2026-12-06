@@ -34,3 +34,12 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 - 命令：`/wyy`
 
 在游戏里搜索和播放网易云音乐。`/wyy` 打开主界面，`/wyy mini` 打开迷你条。可以扫码登录后查看我喜欢的音乐和歌单，并显示封面和歌词。播放时会关掉游戏里的背景音乐，暂停后恢复。会员歌曲在当前账号不能完整播放时不会改放试听。
+
+## 验证监控
+
+- 内部名：VerificationMonitor
+- 版本：0.0.8.0
+- 作者：Mobeilan
+- 命令：`/vmon`
+
+统一读取已加载插件的验证到期时间，在服务器信息栏显示状态点，并在到期前提醒。只读取插件已经提供的状态。

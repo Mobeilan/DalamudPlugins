@@ -70,5 +70,28 @@
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/CloudMusic/images/icon.png",
     "AcceptsFeedback": false
+  },
+  {
+    "Author": "Mobeilan",
+    "Name": "验证监控",
+    "Punchline": "查看已加载插件的验证到期状态",
+    "Description": "统一读取已加载插件的验证到期时间，在服务器信息栏显示状态点，并在到期前提醒。输入 /vmon 打开设置。只读取插件已经提供的状态。",
+    "Changelog": "首次发布。读取已加载插件的验证到期时间，并在到期前提醒。",
+    "InternalName": "VerificationMonitor",
+    "AssemblyVersion": "0.0.8.0",
+    "RepoUrl": "https://github.com/Mobeilan/DalamudPlugins",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/VerificationMonitor/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/VerificationMonitor/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/VerificationMonitor/latest.zip",
+    "LastUpdate": 1796574764,
+    "Tags": [
+      "utility"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "AcceptsFeedback": false
   }
 ]
