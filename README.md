@@ -35,6 +35,15 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 
 在游戏里搜索和播放网易云音乐。`/wyy` 打开主界面，`/wyy mini` 打开迷你条。可以扫码登录后查看我喜欢的音乐和歌单，并显示封面和歌词。播放时会关掉游戏里的背景音乐，暂停后恢复。会员歌曲在当前账号不能完整播放时不会改放试听。
 
+## Spotify
+
+- 内部名：SpotifyPlayer
+- 版本：1.0.0.0
+- 作者：Mobeilan
+- 命令：`/spotify`
+
+在游戏窗口中打开 Spotify 网页播放器。`/spotify` 打开主界面，`/spotify mini` 打开迷你条，`/spotify next`、`/spotify prev`、`/spotify pause` 切歌或暂停。登录、搜索、歌单和歌词都使用 Spotify 自己的页面。播放时会关掉游戏里的背景音乐，过场、读图和副本中会压低音量。需要本机已安装 Microsoft Edge WebView2 运行时。迷你条要显示当前歌词，需要先在网页里打开歌词模式。
+
 ## 验证监控
 
 - 内部名：VerificationMonitor
