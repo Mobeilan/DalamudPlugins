@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## Spotify
 
 - 内部名：SpotifyPlayer
-- 版本：1.0.1.0
+- 版本：1.0.2.0
 - 作者：Mobeilan
 - 命令：`/spotify`
 
