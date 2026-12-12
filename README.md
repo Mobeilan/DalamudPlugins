@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 验证监控
 
 - 内部名：VerificationMonitor
-- 版本：0.1.0.0
+- 版本：0.1.2.0
 - 作者：Mobeilan
 - 命令：`/vmon`
 
