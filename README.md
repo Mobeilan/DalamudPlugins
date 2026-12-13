@@ -52,3 +52,13 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 - 命令：`/vmon`
 
 统一读取已加载插件的验证到期时间，在服务器信息栏显示状态点，并在到期前提醒。只读取插件已经提供的状态。
+
+## 自动Roll点与退本
+
+- 内部名：AutoRollLeave
+- 版本：1.0.0.0
+- 作者：Mobeilan
+- 命令：`/arl`、`/rollleave`
+
+轻量级 FF14 副本掉落自动 Roll 点与自动退本插件。支持需求模式、贪婪模式、放弃模式和禁用Roll点模式（手动Roll）。副本结束后会在检测到所有掉落物都已 Roll 完并结算后自动退本；若有进行中的 Roll 点会忽略 30 秒超时，仅在没有箱子或一直无人开箱满 30 秒时兜底自动退本。支持顶部信息栏快捷切换模式、悬浮倒计时条以及随时一键取消本次退本。
+
