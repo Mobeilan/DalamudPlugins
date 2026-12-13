@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 自动Roll点与退本
 
 - 内部名：AutoRollLeave
-- 版本：1.0.1.0
+- 版本：1.0.2.0
 - 作者：Mobeilan
 - 命令：`/arl`、`/rollleave`
 
