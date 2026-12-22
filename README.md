@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 极简选人界面
 
 - 内部名：QuickCharaSelect
-- 版本：1.0.3.0
+- 版本：1.0.4.0
 - 作者：Mobeilan
 - 命令：`/qcs`
 
