@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 收艇队列
 
 - 内部名：SubmarineQueue
-- 版本：1.3.7.0
+- 版本：1.3.8.0
 - 作者：Mobeilan
 - 命令：`/sq`
 
@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 游戏浏览器
 
 - 内部名：GameBrowser
-- 版本：1.0.8.0
+- 版本：1.0.9.0
 - 作者：Mobeilan
 - 命令：`/web`
 
@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 网易云音乐
 
 - 内部名：CloudMusic
-- 版本：2.0.2.0
+- 版本：2.0.3.0
 - 作者：Mobeilan
 - 命令：`/wyy`
 
@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## Spotify
 
 - 内部名：SpotifyPlayer
-- 版本：1.0.2.0
+- 版本：1.0.3.0
 - 作者：Mobeilan
 - 命令：`/spotify`
 
@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 验证监控
 
 - 内部名：VerificationMonitor
-- 版本：0.1.4.0
+- 版本：0.1.5.0
 - 作者：Mobeilan
 - 命令：`/vmon`
 
@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 自动Roll点与退本
 
 - 内部名：AutoRollLeave
-- 版本：1.0.2.0
+- 版本：1.0.3.0
 - 作者：Mobeilan
 - 命令：`/arl`、`/rollleave`
 
@@ -65,7 +65,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 自动刺鱼
 
 - 内部名：AutoSpear
-- 版本：1.1.0.0
+- 版本：1.1.1.0
 - 作者：Mobeilan
 - 命令：/autospear、/spear、/spear mini
 
@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 极简选人界面
 
 - 内部名：QuickCharaSelect
-- 版本：1.0.4.0
+- 版本：1.0.5.0
 - 作者：Mobeilan
 - 命令：`/qcs`
 
