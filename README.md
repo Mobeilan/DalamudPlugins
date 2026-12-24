@@ -65,7 +65,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 自动刺鱼
 
 - 内部名：AutoSpear
-- 版本：1.1.1.0
+- 版本：1.1.2.0
 - 作者：Mobeilan
 - 命令：/autospear、/spear、/spear mini
 
