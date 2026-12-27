@@ -84,7 +84,7 @@ https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/pluginmaster.json
 ## 招募进队提醒
 
 - 内部名：PartyJoinAlert
-- 版本：1.0.0.0
+- 版本：1.0.1.0
 - 作者：Mobeilan
 - 命令：`/pja`（支持 `/pja on`、`/pja off`、`/pja test`、`/pja stop`）
 
