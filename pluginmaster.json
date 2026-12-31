@@ -174,33 +174,6 @@
     },
     {
         "Author":  "Mobeilan",
-        "Name":  "极简选人界面",
-        "Punchline":  "专为国服打造的极简角色选择界面，仅在选人界面出现",
-        "Description":  "一次性平铺展示国服全大区所有角色，告别长列表翻找。支持中文与拼音首字母秒搜、旧四大区筛选、置顶与备注、一键静默切服预览、点击进入游戏自动确认登录弹窗（可在视图中开关）、保留左下角原版返回按钮、内置 4 套皮肤一键切换、支持角色列表靠左或靠右显示并自动镜像 3D 人物舞台居中，以及打开默认拉近特写。",
-        "Changelog":  "登录成功后改用 IPlayerState.ContentId 精准记录实际登录角色的时间戳，避免多角色切换或原版入口登录时「最近登录」排序记录错位。",
-        "InternalName":  "QuickCharaSelect",
-        "AssemblyVersion":  "1.0.5.0",
-        "RepoUrl":  "https://github.com/Mobeilan/DalamudPlugins",
-        "ApplicableVersion":  "any",
-        "DalamudApiLevel":  15,
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
-        "LastUpdate":  1798087957,
-        "Tags":  [
-                     "lobby",
-                     "character",
-                     "ui",
-                     "utility"
-                 ],
-        "LoadRequiredState":  0,
-        "LoadSync":  false,
-        "CanUnloadAsync":  true,
-        "IconUrl":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/images/icon.png",
-        "AcceptsFeedback":  false
-    },
-    {
-        "Author":  "Mobeilan",
         "Name":  "招募进队提醒",
         "Punchline":  "挂招募切出游戏外时，进队/密聊/小队说话即时强提醒（独立音效+桌面置顶弹窗+中文语音+任务栏闪烁+手机推送）",
         "Description":  "专为挂招募买卖与后台挂机打造的多通道提醒插件（命令 /pja）。同时监控本服小队、跨服小队、密聊与小队频道，在 FF14 切到后台甚至彻底静音时，依然可以通过独立提示音（支持循环直到切回游戏）、Windows 置顶不抢焦点悬浮窗（左键一键切回游戏）、中文 TTS 语音播报、任务栏闪烁及 Bark/Server酱/Discord/飞书/钉钉/企业微信手机推送第一时间通知您，并可选开启进队自动快捷迎宾语。",
@@ -225,6 +198,33 @@
         "LoadSync":  false,
         "CanUnloadAsync":  true,
         "IconUrl":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/PartyJoinAlert/images/icon.png",
+        "AcceptsFeedback":  false
+    },
+    {
+        "Author":  "Mobeilan",
+        "Name":  "极简选人界面",
+        "Punchline":  "专为国服打造的极简角色选择界面，仅在选人界面出现",
+        "Description":  "专为国服打造的极简角色选择界面，仅在选人界面出现。一次性平铺展示国服全大区所有角色，支持中文与拼音首字母秒搜、旧四大区筛选、置顶与备注、一键静默切服预览、自动确认登录弹窗（可开关）、保留左下角原版返回按钮；内置 4 套皮肤一键切换、靠左/靠右停靠与 3D 舞台居中及默认拉近特写；新增选人 3D 背景场景切换（内置 12 套精选场景含绝伊甸、绝亚、绝亚黑洞之翼、陌迪翁监牢，支持全局与按角色单独指定、同步场景 BGM、以及一键导入 TitleEdit TE3/JSON 预设）。",
+        "Changelog":  "新增选人界面 3D 背景场景与 BGM 切换（内置 12 套精选场景：原版星海、仙子糖果屋、十四人委员会、极乐 Elysion、丛林遗迹、月读·彼岸花、妖灵王、零之领域、绝伊甸、绝亚历山大、绝亚·黑洞之翼、陌迪翁监牢）；支持全局默认及右键按角色单独指定场景；新增 TitleEdit 预设导入与管理（支持 TE3/TE2 剪贴板分享码、.json 单文件与目录批量导入及 VFX 特效轨道还原）；修复自定义场景下默认拉近特写及从主界面进入时 BGM 即时切换问题，并支持自动检测原版 TitleEdit 冲突礼让。",
+        "InternalName":  "QuickCharaSelect",
+        "AssemblyVersion":  "1.0.6.0",
+        "RepoUrl":  "https://github.com/Mobeilan/DalamudPlugins",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/latest.zip",
+        "LastUpdate":  1798692024,
+        "Tags":  [
+                     "lobby",
+                     "character",
+                     "ui",
+                     "utility"
+                 ],
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  true,
+        "IconUrl":  "https://raw.githubusercontent.com/Mobeilan/DalamudPlugins/main/plugins/QuickCharaSelect/images/icon.png",
         "AcceptsFeedback":  false
     }
 ]
